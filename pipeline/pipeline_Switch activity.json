@@ -27,7 +27,7 @@
 									"userProperties": [],
 									"typeProperties": {
 										"variableName": "resultMessage",
-										"value": "CSV file is executed"
+										"value": "CSV file is selected from parameters"
 									}
 								}
 							]
@@ -46,7 +46,7 @@
 									"userProperties": [],
 									"typeProperties": {
 										"variableName": "resultMessage",
-										"value": "JSON file is executed"
+										"value": "JSON is selected from parameters"
 									}
 								}
 							]
@@ -64,7 +64,7 @@
 							"userProperties": [],
 							"typeProperties": {
 								"variableName": "resultMessage",
-								"value": "Not CSV or JSON file executed"
+								"value": "Not CSV or JSON file selected"
 							}
 						}
 					]
